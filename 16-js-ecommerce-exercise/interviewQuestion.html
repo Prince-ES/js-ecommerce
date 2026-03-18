@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  
+</body>
+<script>
+
+  
+  function foo(){
+    //var x; // in var both declaration and initialization are hoisted and the variable is initialized as undefined.
+    console.log(x);//will print undefined;
+    var x = 10;
+  }
+  foo();
+  // console.log(x);//will give error
+
+
+  // let x = 20;
+  // function foo(){
+      //let x;////in let only declaration is hoisted and not initialized with something.
+  //   console.log(x);// this will give reference error.
+  //   let x = 10;
+  // }
+  // foo();
+
+  // const y = 10;
+  // function fun(){
+  //   //const y;//declaration is hoisted (although const data type must be initialized at the time of declaration but this is how hoisting works.)
+  //   console.log(y);
+  //   const y = 20;
+  // }
+  // fun();
+
+  console.log([1, 2] == [1, 2]);//this will always give false because object compares references of objects on values.
+</script>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  
+</body>
+<script type="module"></script>
+<script>
+  function calcOrderDate(dateCode){
+  const dateStr = dateCode;
+  const date = new Date(dateStr);
+
+  //get the day of the week and date
+  const options = {weekday:'long',month:'long', day:'numeric'};
+  const formattedDate = date.toLocaleDateString('en-US', options);
+  return formattedDate;
+}
+
+console.log(calcOrderDate("2024-08-09T08:58:13.523Z"));
+
+const currentTime = new Date();
+
+let arr=["op","op not", "up", "grow"];
+arr = arr.filter((index)=>{
+  return false;
+})
+console.log(arr);
+</script>
+</html>
